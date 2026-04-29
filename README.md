@@ -128,6 +128,26 @@ time.sleep(0.5)
 p.cut()
 ```
 
+## Examples
+
+Runnable scripts in the [`examples/`](examples/) folder:
+
+| File | Description |
+|---|---|
+| [`01_hello_world.py`](examples/01_hello_world.py) | Minimal print + cut |
+| [`02_text_formatting.py`](examples/02_text_formatting.py) | Alignment, bold, underline, size |
+| [`03_receipt.py`](examples/03_receipt.py) | Full receipt with items, VAT, totals |
+| [`04_image.py`](examples/04_image.py) | Print any image (auto B&W) |
+| [`05_qrcode.py`](examples/05_qrcode.py) | Built-in ESC/POS QR code |
+| [`06_barcode.py`](examples/06_barcode.py) | EAN-13 and CODE128 barcodes |
+| [`07_kitchen_order.py`](examples/07_kitchen_order.py) | Large-text kitchen order ticket |
+| [`08_nvram_config.py`](examples/08_nvram_config.py) | Proprietary NVRAM config commands |
+
+```bash
+source .venv/bin/activate
+python examples/03_receipt.py
+```
+
 ## References
 
 - [Xprinter user manual](https://www.xprintertech.com/pos-printer-user-manual)
